@@ -68,6 +68,11 @@ Optimise night delivery operations selectively, prioritise underperforming citie
 ## Project Notebook
 https://colab.research.google.com/drive/1O5lMB7N95ATSvgTbevgZhaTxZEHrceGp?usp=sharing
 
+## Dashboard Deliverables
+
+Dashboard PDF: 
+Editable Power BI Dashboard: 
+
 ## Author
 Suhanikalburgi
 
