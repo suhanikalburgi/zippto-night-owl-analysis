@@ -66,7 +66,7 @@ The project uses Python and statistical analysis to identify operational ineffic
 Optimise night delivery operations selectively, prioritise underperforming cities and use targeted incentives instead of blanket free-delivery campaigns.
 
 ## Project Notebook
-https://colab.research.google.com/drive/1O5lMB7N95ATSvgTbevgZhaTxZEHrceGp?usp=sharing
+https://colab.research.google.com/drive/193v5fevXRbEwxSZQUpW6udnSNWCDdTRh#scrollTo=vlDXvRPYZVrf
 
 ## Dashboard Deliverables
 
